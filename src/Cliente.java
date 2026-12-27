@@ -16,6 +16,8 @@ public class Cliente {
     public Cliente(String nombre, String dni) {
         this.nombre = nombre;
         this.dni = dni;
+        this.socio = false;
+        this.membresia = "";
     }
 
     //Getter y setters
@@ -45,6 +47,9 @@ public class Cliente {
 
     //funcion descuento
     public double getDescuento(){
+        if (!this.socio){
+            return 0;
+        }
         if ("Premium".equalsIgnoreCase(membresia)){
             return 0.20;
         } else if ("Oro".equalsIgnoreCase(membresia)) {
@@ -57,6 +62,9 @@ public class Cliente {
 
     @Override
     public String toString(){
-        return "Nombre: " + this.nombre + " Dni: " + this.dni + " Tipo de membresia: " + this.membresia;
+        if (socio){
+            return "Nombre: " + this.nombre + " Dni: " + this.dni + " Tipo de membresia: " + this.membresia;
+        }
+        return "Nombre: " + this.nombre + " Dni: " + this.dni +  " -No es socio";
     }
 }
