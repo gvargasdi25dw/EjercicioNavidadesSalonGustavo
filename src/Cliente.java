@@ -43,5 +43,20 @@ public class Cliente {
         this.membresia = membresia;
     }
 
+    //funcion descuento
+    public double getDescuento(){
+        if ("Premium".equalsIgnoreCase(membresia)){
+            return 0.20;
+        } else if ("Oro".equalsIgnoreCase(membresia)) {
+            return 0.15;
+        } else if ("Platino".equalsIgnoreCase(membresia)) {
+            return 0.10;
+        }
+        return 0;
+    }
 
+    @Override
+    public String toString(){
+        return "Nombre: " + this.nombre + " Dni: " + this.dni + " Tipo de membresia: " + this.membresia;
+    }
 }
