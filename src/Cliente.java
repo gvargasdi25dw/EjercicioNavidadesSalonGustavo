@@ -18,4 +18,30 @@ public class Cliente {
         this.dni = dni;
     }
 
+    //Getter y setters
+    public String getNombre() {
+        return this.nombre;
+    }
+
+    public String getDni() {
+        return this.dni;
+    }
+
+    public boolean esSocio() {
+        return this.socio;
+    }
+
+    public String getMembresia() {
+        return this.membresia;
+    }
+
+    public void setSocio(boolean socio){
+        this.socio = socio;
+    }
+
+    public void setMembresia(String membresia) {
+        this.membresia = membresia;
+    }
+
+
 }
