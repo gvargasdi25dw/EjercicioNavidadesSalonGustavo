@@ -71,4 +71,16 @@ public class Salon {
         }
         return resultado;
     }
+
+    public void mostrarClientes(){
+        for (int i = 0; i < this.numClientes; i++) {
+            System.out.println(this.clientes[i]);
+        }
+    }
+
+    public void mostrarVisitas(){
+        for (int i = 0; i < this.numVisitas; i++) {
+            System.out.println(this.visitas[i]);
+        }
+    }
 }
